@@ -1,4 +1,4 @@
 # first-try
 This is my first repository.
 <br>
-Author - kuldeep shekhawat
+Author - kuldeep singh shekhawat 
