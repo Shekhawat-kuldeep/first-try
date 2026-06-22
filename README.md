@@ -1,2 +1,3 @@
 # first-try
-This is my first repository
+This is my first repository.
+Author - kuldeep shekhawat
